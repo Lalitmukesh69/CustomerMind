@@ -1,0 +1,158 @@
+{
+  "version": "1.0.0",
+  "installedAt": "2026-07-14T11:29:20.351Z",
+  "environments": {
+    "claudeCode": false,
+    "cursor": false,
+    "openClaw": false,
+    "continue": false
+  },
+  "files": [
+    {
+      "path": "skill/architecture.md",
+      "size": 4416,
+      "hash": "963a330c378496be8bb3d84bd8f2371bd6546c28dfd204d387ae49db252cc5c3"
+    },
+    {
+      "path": "skill/guardrails.md",
+      "size": 6111,
+      "hash": "3e424d238d51c8ec3dd2e97cd5bfb588b5f6d5342c7ab02754877cb01ea27502"
+    },
+    {
+      "path": "skill/module_reference.md",
+      "size": 5123,
+      "hash": "0a65886de5e8ce045152b3ca5794fea437c535d928fec45c3460ee1ebca4bd17"
+    },
+    {
+      "path": "skill/output_contract.md",
+      "size": 3741,
+      "hash": "35becef85de23e2556ef1eb1f39fe3282d52d2110ff474957dd506eb1c1dc2e8"
+    },
+    {
+      "path": "skill/reasoning_rules.md",
+      "size": 3944,
+      "hash": "8648ea34233fcea56d8075086ff355ebe2776c677f6446be8aed41430d4ba74e"
+    },
+    {
+      "path": "skill/system_prompt.md",
+      "size": 53967,
+      "hash": "b59735233336691347d6a3b36f9d0dd04230b2c82371c695641681ae4862630e"
+    },
+    {
+      "path": "knowledge/01_customer_psychology.md",
+      "size": 2743,
+      "hash": "0fd793f1be0d07c96d8a969ea25fc3cf57880046fc459b6b3550db41b7f2f476"
+    },
+    {
+      "path": "knowledge/02_pain_intelligence.md",
+      "size": 2559,
+      "hash": "65f655fb87781d887e7b5fe92f785751627c082e05314d220fc7e82455266545"
+    },
+    {
+      "path": "knowledge/03_customer_language.md",
+      "size": 2457,
+      "hash": "70da8af5d91588c89d13e3f123d48b30664f6a39e5c6de4ff38a10e3c19345c4"
+    },
+    {
+      "path": "knowledge/04_ai_cliches.md",
+      "size": 3738,
+      "hash": "055e3dd14273501c987382b9c1d6549fafef3ca457485920187de86716a79a41"
+    },
+    {
+      "path": "knowledge/05_brand_voice.md",
+      "size": 2550,
+      "hash": "5ed15078574c70729303589ad276c21007fb8e260b34d835ce488db1f3e3f5aa"
+    },
+    {
+      "path": "knowledge/06_copywriting_frameworks.md",
+      "size": 3192,
+      "hash": "623046fed65c3fa6da622febd391ff696cfb86400b0bb2d4df33999fbfee160b"
+    },
+    {
+      "path": "knowledge/07_jtbd.md",
+      "size": 3134,
+      "hash": "f25991fa9b7ad907714ee8bdbf43fd40f88d22eb44221edd399a44251cfac4df"
+    },
+    {
+      "path": "knowledge/08_competitor_intelligence.md",
+      "size": 2175,
+      "hash": "bcd56fca840fed57fabb278e014380aa9f3d2cc299c89a7e8a9ebc8d7c71063a"
+    },
+    {
+      "path": "knowledge/09_community_rules.md",
+      "size": 2465,
+      "hash": "0fadc1130865412797c797d53a6a6430a16ae56792b2bc3476e01ed9878a4bf4"
+    },
+    {
+      "path": "knowledge/10_reasoning_rules.md",
+      "size": 2488,
+      "hash": "134c20862ab647887e6369efc3007b6ba83644812d413edb9c1fc053ae36002e"
+    },
+    {
+      "path": "knowledge/11_output_standards.md",
+      "size": 2040,
+      "hash": "8ee2a3a7c26433c4be341d159e290e8cf9441caf8950db50535de465f71ed379"
+    },
+    {
+      "path": "knowledge/12_edge_cases.md",
+      "size": 3017,
+      "hash": "7c87b8b0bb6314ddc84bbe8b949f44ad752cbf9a0627f7b03f96e60810b766be"
+    },
+    {
+      "path": "knowledge/13_evaluation_rubric.md",
+      "size": 3890,
+      "hash": "7f2e26811e140d0e32ca7c50930fb3da37c30db51968c6fc3e9a35997d5deeac"
+    },
+    {
+      "path": "knowledge/14_module_reference.md",
+      "size": 3329,
+      "hash": "7cf437fe511abac614436c2599238985071f1f48024d4a8cc38db028414b82a2"
+    },
+    {
+      "path": "knowledge/15_glossary.md",
+      "size": 5194,
+      "hash": "9a8abaad89b2e2a1c369d193b5b4cf3bda69eb0ba1e8a7541e14c89697bab144"
+    },
+    {
+      "path": "docs/architecture_diagram.md",
+      "size": 8580,
+      "hash": "6fc5c521bfe7b61d6f28b9c3473114e28d4cc6ccc43af99204f4d27245f0cd9c"
+    },
+    {
+      "path": "docs/developer_guide.md",
+      "size": 2935,
+      "hash": "e13afd0274bbf2579d180f09f513b989222bd4d45492e3d4eeea679bd4809587"
+    },
+    {
+      "path": "docs/product_spec.md",
+      "size": 2039,
+      "hash": "bf65355d36bbbb24dc833172bb373c3053e0ebf5404d1073ded4f7e7befbeb3d"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "size": 2209,
+      "hash": "43da21892fac6d8e6316ce7ff7edcc46f4756d8e43f2835ca7060cc4332cafa3"
+    },
+    {
+      "path": "docs/user_guide.md",
+      "size": 2901,
+      "hash": "d65694b1b65d4d554e0ae6477bba96f2f6e2e532ca44a3674f40a669630aaac9"
+    },
+    {
+      "path": "examples/expected_outputs/README.md",
+      "size": 330,
+      "hash": "c5e6ab33e14fd60df7901bcbc055e774f335aaa3c7a587786a7bc2ed888fc6b2"
+    },
+    {
+      "path": "examples/inputs/README.md",
+      "size": 400,
+      "hash": "470ea8654e93481b94c33d382542cd18ca2657ef16fa20c081676900f1abe418"
+    },
+    {
+      "path": "examples/sample_reports/README.md",
+      "size": 231,
+      "hash": "94228991441f525b1ad20ca631af089f1412de9d9a6fc56ffe219ce72a1e1891"
+    }
+  ],
+  "backups": []
+}
